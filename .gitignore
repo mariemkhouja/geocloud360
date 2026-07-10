@@ -1,0 +1,66 @@
+# =====================
+# Environment variables
+# =====================
+.env
+.env.*
+!.env.example
+geocloud360-backend/.env
+geocloud360-backend/.env.*
+geocloud360-frontend/.env
+geocloud360-frontend/.env.*
+
+# =====================
+# Python / Django
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+
+venv/
+env/
+.venv/
+
+staticfiles/
+media/
+geocloud360-backend/media/
+geocloud360-backend/staticfiles/
+
+*.log
+
+# =====================
+# AI models / heavy files
+# =====================
+*.pt
+*.pth
+*.onnx
+
+# =====================
+# Node / React
+# =====================
+node_modules/
+geocloud360-frontend/node_modules/
+
+dist/
+build/
+geocloud360-frontend/dist/
+geocloud360-frontend/build/
+
+.vite/
+
+# =====================
+# IDE / OS
+# =====================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =====================
+# Secrets / keys
+# =====================
+*.pem
+*.key
+credentials.json

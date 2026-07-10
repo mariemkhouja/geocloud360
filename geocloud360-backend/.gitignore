@@ -1,0 +1,22 @@
+# Python / Django
+__pycache__/
+*.pyc
+*.pyo
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+.env
+
+# Virtual env
+geocloud360-env/
+venv/
+env/
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
